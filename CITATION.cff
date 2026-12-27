@@ -1,0 +1,11 @@
+cff-version: "1.2.0"
+message: "Please cite this software if you use the replication code. Cite the original datasets separately when you use them."
+type: software
+title: "Replication Code for Rating Resolution and Emotional Inertia: Estimability, Individual Rank Preservation, and Cross-Period Stability"
+authors:
+  - family-names: "She"
+    given-names: "Xiaoyu"
+    orcid: "https://orcid.org/0009-0008-1119-1988"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/RexLawAngus/rating-resolution-emotional-inertia"
