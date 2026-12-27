@@ -1,0 +1,11 @@
+*.tsv
+*.npy
+*.zip
+*.sav
+data/
+04_transfer/
+__pycache__/
+*.csv
+!expected/*.csv
+*.xlsx
+*.jsonl
